@@ -1,0 +1,24 @@
+name: "Suggest a change · Предложение"
+description: "Tell us what you wanted to achieve."
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Remove keys, names, local paths, invitations and project data. Не добавляйте личные данные и файлы проекта."
+  - type: input
+    id: answer1
+    attributes:
+      label: "What were you trying to do? · Цель"
+    validations:
+      required: true
+  - type: textarea
+    id: answer2
+    attributes:
+      label: "Where did you get stuck? · Что помешало"
+    validations:
+      required: true
+  - type: textarea
+    id: answer3
+    attributes:
+      label: "What would make it easier? · Предложение"
+    validations:
+      required: true

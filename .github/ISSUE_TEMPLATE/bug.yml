@@ -1,0 +1,31 @@
+name: "Report a problem · Ошибка"
+description: "Reproduce a failure with test data."
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Remove keys, names, local paths, invitations and project data. Не добавляйте личные данные и файлы проекта."
+  - type: input
+    id: answer1
+    attributes:
+      label: "App build, macOS and chip · Версия и Mac"
+    validations:
+      required: true
+  - type: textarea
+    id: answer2
+    attributes:
+      label: "Game type and engine · Тип игры и движок"
+    validations:
+      required: true
+  - type: textarea
+    id: answer3
+    attributes:
+      label: "Steps to reproduce · Шаги"
+      description: "For story settings, mention New Game, Script or agent and use invented values. Для настроек сценария укажите, где их меняли. Пример должен быть вымышленным."
+    validations:
+      required: true
+  - type: textarea
+    id: answer4
+    attributes:
+      label: "Expected and actual result · Ожидание и результат"
+    validations:
+      required: true
