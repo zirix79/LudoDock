@@ -1,0 +1,20 @@
+LudoDock Studio 0.25.0 Beta · Evaluation license
+© 2026 Zirix Studio. All rights reserved.
+
+The rights holder grants recipients who received an official beta build a free, non-exclusive, non-transferable license to install that build on devices they control, evaluate its features, create and test their own game prototypes and share feedback. You may keep a personal backup. You do not need to submit feedback to use the beta.
+
+Permission covers the distributed application for evaluation only. It does not grant permission to redistribute, sell, sublicense, host as a service, modify or publish the application or its source, except as required by applicable law. No right to use the product name or marks for another product is granted. Future versions may have different terms or pricing. There is no subscription or automatic conversion to a paid plan.
+
+Your own work remains yours. These terms make no claim to your game, data or creative contributions. You may include LudoDock's supplied HTML5 game starter code in your games, change it and distribute those games, including commercially. No rights are granted to third-party assets, brands or model output beyond their respective terms. Review service terms and costs before use. Open-source components keep their own licenses. See ThirdParty.txt and Node-LICENSE.txt in the application resources.
+
+Please send only feedback you are free to share. By sending feedback you allow the developer to use your suggestions to improve the product without payment or an obligation to implement them. Do not include private data, source code or confidential material.
+
+Beta software can fail or change. Keep independent backups. No support, availability or warranty is promised to the extent permitted by law. Mandatory rights under applicable law are unaffected.
+
+Условия участия в бете
+
+Правообладатель разрешает бесплатно установить полученную от него бета-версию на собственные устройства, хранить резервную копию, тестировать возможности и делать прототипы. Отзывы добровольны. Подписки и автоматического перехода на оплату нет. Условия будущих версий могут измениться.
+
+Права на приложение и его код сохраняются у правообладателя. Лицензия не разрешает распространять приложение или его исходники, изменять, продавать, сублицензировать или предоставлять приложение как сервис, кроме случаев, предусмотренных законом. Права на свои проекты остаются у авторов. Поставляемые стартовые HTML5-шаблоны можно изменять и распространять в составе своих игр, включая коммерческие. Действуют отдельные условия сервисов, сторонних компонентов и материалов.
+
+Отправляя предложения, вы разрешаете использовать их для развития продукта без оплаты. Не передавайте чужие материалы, исходный код, секреты или личные данные. Сохраняйте отдельные копии работ. В бете возможны ошибки, поддержка и бесперебойная работа не гарантируются. Обязательные по закону права сохраняются.
